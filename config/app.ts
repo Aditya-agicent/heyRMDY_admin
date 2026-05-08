@@ -20,7 +20,7 @@ export const appConfig = {
   aws: {
     bucket: env.BUCKET_NAME,
     region: env.AWS_REGION,
-    accessKey: env.AWS_ACCESS_KEY,
-    secretKey: env.AWS_SECRET_ACCESS_KEY,
+    accessKey: env.AWS_ACCESS_KEY_ID,
+    secretKey: env.AWS_SECRET_ACCESS_KEY_ID,
   },
 } as const;

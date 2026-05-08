@@ -20,10 +20,10 @@ const envSchema = z
     GOOGLE_CLIENT_ID: z.string().optional(),
     APPLE_CLIENT_ID: z.string().optional(),
     APPLE_AUTH_KEY: z.string().url().optional().default("https://appleid.apple.com/auth/keys"),
-    BUCKET_NAME:z.string().optional(),
-    AWS_REGION:z.string().optional(),
-    AWS_ACCESS_KEY:z.string().optional(),
-    AWS_SECRET_ACCESS_KEY:z.string().optional(),
+    BUCKET_NAME: z.string().optional(),
+    AWS_REGION: z.string().optional(),
+    AWS_ACCESS_KEY_ID: z.string().optional(),
+    AWS_SECRET_ACCESS_KEY_ID: z.string().optional(),
   })
 
 const parsed = envSchema.safeParse(process.env);
