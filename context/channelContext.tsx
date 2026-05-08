@@ -46,7 +46,8 @@ export interface Channel {
 
 export interface ChannelResponse {
   message: string;
-  users: Channel[];
+  channels: Channel[];
+
 }
 
 /* ================= CONTEXT TYPE ================= */
